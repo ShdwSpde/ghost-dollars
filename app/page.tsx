@@ -92,6 +92,14 @@ export default async function Page() {
                 </li>
               ))}
             </ul>
+
+            <p className="footer-credit" style={{ marginTop: "1.5rem", fontSize: "0.82rem" }}>
+              Made by{" "}
+              <a href="https://radicalimagination.xyz" target="_blank" rel="noopener noreferrer">
+                Radical Imagination
+              </a>
+              , a cultural technology studio in Queens.
+            </p>
           </div>
         </footer>
       </main>

@@ -63,3 +63,7 @@ Tests:
 ```
 npx vitest run
 ```
+
+---
+
+Made by [Radical Imagination](https://radicalimagination.xyz), a cultural technology studio in Queens.
